@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"bookstore-a0b60","appId":"1:81056150637:android:3ca505669229ccac3b7b64","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"bookstore-a0b60","configurations":{"android":"1:81056150637:android:3ca505669229ccac3b7b64","web":"1:81056150637:web:1d64742afd6ae38c3b7b64"}}}}}}
